@@ -11,3 +11,6 @@ This is a medical diagnosis expert system for the following medical conditions:
 * common rash/itch,insect bite
 * acne
 * atopic dermatitis (eczema)
+
+
+Developed using Prolog
